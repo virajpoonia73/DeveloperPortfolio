@@ -1,0 +1,63 @@
+OUTPUT OF ls -la ~
+total 92
+drwxr-x--- 11 viraj_poonia viraj_poonia  4096 Nov 28 11:21 .
+drwxr-xr-x  3 root         root          4096 Oct  2 08:00 ..
+-rw-------  1 viraj_poonia viraj_poonia 12940 Nov  9 11:47 .bash_history
+-rw-r--r--  1 viraj_poonia viraj_poonia   220 Oct  2 08:00 .bash_logout
+-rw-r--r--  1 viraj_poonia viraj_poonia  3771 Oct  2 08:00 .bashrc
+drwxr-x---  4 viraj_poonia viraj_poonia  4096 Oct  2 08:02 .cache
+drwxr-x---  4 viraj_poonia viraj_poonia  4096 Oct  4 12:46 .config
+-rw-r--r--  1 viraj_poonia viraj_poonia    81 Nov 28 11:19 .gitconfig
+drwxr-xr-x  2 viraj_poonia viraj_poonia  4096 Oct  2 08:02 .landscape
+-rw-------  1 viraj_poonia viraj_poonia    20 Nov 28 11:19 .lesshst
+drwx------  3 viraj_poonia viraj_poonia  4096 Oct  9 14:46 .local
+-rw-r--r--  1 viraj_poonia viraj_poonia     0 Nov 28 11:16 .motd_shown
+-rw-r--r--  1 viraj_poonia viraj_poonia   807 Oct  2 08:00 .profile
+drwxr-xr-x  8 viraj_poonia viraj_poonia  4096 Nov 28 11:53 DeveloperPortfolio
+drwxr-xr-x  2 viraj_poonia viraj_poonia  4096 Oct  9 15:22 Downloads
+drwxr-xr-x  2 viraj_poonia viraj_poonia  4096 Oct  9 15:17 cse103_backups
+drwxr-xr-x  4 viraj_poonia viraj_poonia  4096 Nov  8 14:17 cse103_lab
+drwxr-xr-x  3 viraj_poonia viraj_poonia  4096 Nov  2 11:10 git-practice
+-rwxr-xr-x  1 viraj_poonia viraj_poonia   575 Oct  9 15:21 script5_organizer.sh
+-rwxr-xr-x  1 viraj_poonia viraj_poonia   744 Oct  9 15:25 script6_sysreport.sh
+-rw-r--r--  1 viraj_poonia viraj_poonia  1601 Oct  9 15:29 system_report.txt
+
+OUTPUT OF ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24148 15328 ?        Ss   11:16   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  11:16   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   11:16   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  11:16   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          45  0.0  0.2  50648 19904 ?        S<s  11:16   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22432 14452 ?        Ss   11:16   0:00 /usr/lib/systemd/systemd-resolved
+root          87  0.0  0.1  34928 12232 ?        Ss   11:16   0:00 /usr/lib/systemd/systemd-udevd
+root         107  0.0  0.0   2888  2016 ?        Ss   11:16   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         108  0.0  0.0   4472  3136 ?        Ss   11:16   0:00 /usr/sbin/cron -f -P
+
+OUTPUT OF df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         854G  592G  263G  70% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   40K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  572K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+B:\              98G   17G   82G  17% /mnt/b
+C:\             854G  592G  263G  70% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+
+OUTPUT OF free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       575Mi       6.8Gi       4.2Mi       436Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
